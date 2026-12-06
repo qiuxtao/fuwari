@@ -27,7 +27,7 @@ export const siteConfig: SiteConfig = {
 	},
 	background: {
 		enable: true,
-		src: "https://qiuxiaotao.cn/background.jpg",
+		src: "https://static.qiuxiaotao.cn/assets/backgrounds/background.jpg",
 		position: "center",
 		size: "cover",
 		repeat: "no-repeat",
@@ -40,7 +40,7 @@ export const siteConfig: SiteConfig = {
 	},
 	favicon: [
 		{
-			src: "https://qiuxiaotao.cn/favicon.ico",
+			src: "https://static.qiuxiaotao.cn/assets/icons/favicon.ico",
 		},
 	],
 };
@@ -72,7 +72,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "https://qiuxiaotao.cn/avatar.jpg",
+	avatar: "https://static.qiuxiaotao.cn/assets/avatars/avatar.jpg",
 	name: "秋晓桃",
 	bio: "嗨，别来无恙啊！",
 	links: [
